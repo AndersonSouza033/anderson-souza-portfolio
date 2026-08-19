@@ -1,0 +1,61 @@
+/* Seção Sobre */
+.sobre {
+    padding: 120px 5%;
+    background-color: var(--cor-branco);
+}
+
+.apresentacao-sobre {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.foto-sobre {
+    position: relative;
+    width: 400px;
+    height: 600px;
+}
+
+.moldura-foto-sobre {
+    position: relative;
+    z-index: 2;
+    width: 400px;
+    height: 600px;
+    padding: 8px;
+    background-color: var(--cor-verde);
+}
+
+.placeholder-foto-sobre {
+    font-size: 15px;
+}
+
+.detalhe-foto-sobre {
+    position: absolute;
+    right: -25px;
+    bottom: -25px;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--cor-verde);
+}
+
+.texto-sobre {
+    max-width: 760px;
+}
+
+.texto-sobre h3 {
+    max-width: 650px;
+    margin-bottom: 30px;
+    font-size: clamp(34px, 3vw, 50px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.texto-sobre p {
+    margin-bottom: 20px;
+    color: var(--cor-texto-secundario);
+    font-size: 16px;
+    line-height: 1.9;
+}

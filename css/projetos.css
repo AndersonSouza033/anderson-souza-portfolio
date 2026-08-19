@@ -1,0 +1,279 @@
+/* ==================================================
+   PROJETOS
+================================================== */
+
+.projetos {
+    padding: 110px 5%;
+
+    background-color: var(--cor-branco);
+}
+
+
+.container-projetos {
+    width: 100%;
+    max-width: var(--largura-maxima);
+
+    margin: 0 auto;
+}
+
+
+/* Grade */
+
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+}
+
+.card-projeto {
+    overflow: hidden;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 14px;
+
+    background-color: var(--cor-fundo);
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.card-projeto:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--cor-verde);
+}
+
+
+/* Imagem */
+
+.imagem-projeto {
+    position: relative;
+
+    width: 100%;
+    height: 280px;
+
+    overflow: hidden;
+
+    background-color: var(--cor-verde-claro);
+}
+
+
+.imagem-projeto img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+
+.card-projeto:hover .imagem-projeto img {
+    transform: scale(1.03);
+}
+
+
+/* Placeholder para projetos sem imagem */
+
+.placeholder-projeto {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--cor-verde);
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* Status */
+
+.status-projeto {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 8px 12px;
+
+    border-radius: 30px;
+
+    background-color: var(--cor-branco);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.status-projeto > span {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+}
+
+
+/* Concluído */
+
+.status-concluido {
+    color: var(--cor-verde);
+}
+
+
+.status-concluido > span {
+    background-color: var(--cor-verde);
+}
+
+
+/* Em desenvolvimento */
+
+.status-desenvolvimento {
+    color: #9a6700;
+}
+
+
+.status-desenvolvimento > span {
+    background-color: #d99b16;
+}
+
+
+/* Conteúdo */
+
+.conteudo-projeto {
+    padding: 30px;
+}
+
+
+.tipo-projeto {
+    margin-bottom: 12px;
+
+    color: var(--cor-verde);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+.conteudo-projeto h3 {
+    margin-bottom: 14px;
+
+    color: var(--cor-texto);
+
+    font-size: 25px;
+}
+
+
+.conteudo-projeto p {
+    margin-bottom: 24px;
+
+    color: var(--cor-texto-secundario);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* Tecnologias */
+
+.tecnologias-projeto {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 28px;
+}
+
+
+.tecnologias-projeto span {
+    padding: 7px 10px;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 5px;
+
+    background-color: var(--cor-branco);
+
+    color: var(--cor-texto-secundario);
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* Link */
+
+.link-projeto {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--cor-verde);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: gap 0.3s ease;
+}
+
+
+.link-projeto:hover {
+    gap: 15px;
+}
+
+
+.link-projeto span {
+    font-size: 18px;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 850px) {
+
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .projetos {
+        padding: 75px 7%;
+    }
+
+
+    .imagem-projeto {
+        height: 220px;
+    }
+
+
+    .conteudo-projeto {
+        padding: 24px;
+    }
+
+}

@@ -1,0 +1,320 @@
+/* Todas Responsividades */
+
+@media (max-width: 1250px) {
+    .container-cabecalho {
+        gap: 20px;
+    }
+
+    .menu {
+        gap: 4px;
+    }
+
+    .menu a {
+        padding: 0 11px;
+    }
+
+    .foto-principal {
+        width: 440px;
+        height: 440px;
+    }
+
+    .area-foto {
+        min-height: 570px;
+    }
+
+    .apresentacao-sobre {
+        grid-template-columns: 360px 1fr;
+        gap: 70px;
+    }
+
+    .foto-sobre,
+    .moldura-foto-sobre {
+        width: 360px;
+        height: 540px;
+    }
+
+    .conteudo-trajetoria {
+        grid-template-columns: 260px 1fr;
+        gap: 60px;
+    }
+
+    .lista-tecnologias {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    :root {
+        --altura-cabecalho: 86px;
+    }
+
+    .container-cabecalho {
+        padding: 0 7%;
+    }
+
+    .texto-logo span,
+    .botao-curriculo,
+    .navegacao {
+        display: none;
+    }
+
+    .inicio {
+        padding: calc(var(--altura-cabecalho) + 55px) 7% 70px;
+    }
+
+    .conteudo-inicial {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .texto-inicial {
+        margin: 0 auto;
+    }
+
+    .linha-destaque,
+    .texto-inicial p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .botoes-iniciais,
+    .redes-sociais {
+        justify-content: center;
+    }
+
+    .area-foto {
+        min-height: 560px;
+        margin-top: 30px;
+    }
+
+    .sobre,
+    .experiencia,
+    .tecnologias,
+    .contato {
+        padding: 90px 7%;
+    }
+
+    .apresentacao-sobre {
+        grid-template-columns: 320px 1fr;
+        gap: 60px;
+    }
+
+    .foto-sobre,
+    .moldura-foto-sobre {
+        width: 320px;
+        height: 480px;
+    }
+
+    .conteudo-trajetoria {
+        grid-template-columns: 230px 1fr;
+        gap: 50px;
+    }
+
+    .conteudo-contato {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .lista-tecnologias {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Tablet pequeno */
+@media (max-width: 800px) {
+    .apresentacao-sobre {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .foto-sobre {
+        margin: 0 auto;
+    }
+
+    .conteudo-trajetoria {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .resumo-profissional {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 1px solid var(--cor-borda);
+        border-left: none;
+        border-bottom: 1px solid var(--cor-borda);
+    }
+
+    .item-resumo {
+        border-right: 1px solid var(--cor-borda);
+        border-bottom: none;
+    }
+
+    .item-resumo:last-child {
+        border-right: none;
+    }
+
+    .lista-tecnologias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lista-competencias {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+    :root {
+        --altura-cabecalho: 76px;
+    }
+
+    .container-cabecalho {
+        padding: 0 6%;
+    }
+
+    .icone-logo {
+        width: 46px;
+        height: 46px;
+        border-width: 3px;
+    }
+
+    .icone-logo span {
+        font-size: 16px;
+    }
+
+    .texto-logo strong {
+        font-size: 18px;
+    }
+
+    .inicio {
+        padding: calc(var(--altura-cabecalho) + 45px) 7% 60px;
+    }
+
+    .texto-inicial h1 {
+        font-size: 52px;
+        letter-spacing: -3px;
+    }
+
+    .texto-inicial h2 {
+        font-size: 23px;
+    }
+
+    .texto-inicial p {
+        font-size: 16px;
+    }
+
+    .botoes-iniciais {
+        flex-direction: column;
+    }
+
+    .botao {
+        width: 100%;
+    }
+
+    .area-redes {
+        margin-top: 55px;
+    }
+
+    .area-foto {
+        min-height: 410px;
+    }
+
+    .foto-principal {
+        width: min(350px, 90vw);
+        height: min(350px, 90vw);
+    }
+
+    .circulo-decorativo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .pontos {
+        width: 100px;
+        height: 90px;
+    }
+
+    .sobre,
+    .experiencia,
+    .tecnologias,
+    .contato {
+        padding: 75px 7%;
+    }
+
+    .cabecalho-secao,
+    .titulo-bloco {
+        margin-bottom: 55px;
+    }
+
+    .cabecalho-secao h2,
+    .titulo-bloco h2,
+    .texto-contato h2 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+
+    .foto-sobre,
+    .moldura-foto-sobre {
+        width: min(340px, 86vw);
+        height: min(510px, 129vw);
+    }
+
+    .detalhe-foto-sobre {
+        right: -12px;
+        bottom: -12px;
+    }
+
+    .resumo-profissional {
+        grid-template-columns: 1fr;
+    }
+
+    .item-resumo {
+        padding-left: 0;
+        border-right: none;
+        border-bottom: 1px solid var(--cor-borda);
+    }
+
+    .item-resumo:last-child {
+        border-bottom: none;
+    }
+
+    .item-experiencia {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 35px;
+    }
+
+    .grade-competencias {
+        grid-template-columns: 1fr;
+    }
+
+    .card-tecnico {
+        grid-column: auto;
+    }
+
+    .card-competencia,
+    .cartao-contato {
+        padding: 22px;
+    }
+
+    .lista-tecnologias {
+        grid-template-columns: 1fr;
+    }
+
+    .tecnologia {
+        min-height: 72px;
+    }
+
+    .botao-whatsapp {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .rodape .container-padrao {
+        flex-direction: column;
+        text-align: center;
+    }
+}

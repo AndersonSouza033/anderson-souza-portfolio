@@ -1,0 +1,125 @@
+/* Seção experiência */
+.experiencia {
+    padding: 120px 5%;
+    background-color: var(--cor-fundo);
+}
+
+.conteudo-trajetoria {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.resumo-profissional {
+    position: sticky;
+    top: calc(var(--altura-cabecalho) + 35px);
+    border-left: 1px solid var(--cor-borda);
+}
+
+.item-resumo {
+    padding: 28px 35px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.item-resumo:last-child {
+    border-bottom: none;
+}
+
+.item-resumo strong {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--cor-verde);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.item-resumo span {
+    color: var(--cor-texto-secundario);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.linha-tempo {
+    position: relative;
+    max-width: 850px;
+}
+
+.linha-tempo::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 7px;
+    width: 1px;
+    background-color: var(--cor-borda);
+}
+
+.item-experiencia {
+    position: relative;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 35px;
+    padding-left: 45px;
+    padding-bottom: 70px;
+}
+
+.item-experiencia:last-child {
+    padding-bottom: 0;
+}
+
+.marcador-experiencia {
+    position: absolute;
+    top: 3px;
+    left: 0;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--cor-verde);
+    border-radius: 50%;
+    background-color: var(--cor-fundo);
+}
+
+.marcador-experiencia span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--cor-verde);
+}
+
+.periodo-experiencia {
+    color: var(--cor-verde);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.conteudo-experiencia {
+    max-width: 700px;
+}
+
+.empresa {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--cor-texto-secundario);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.conteudo-experiencia h3 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.conteudo-experiencia p {
+    margin-bottom: 16px;
+    color: var(--cor-texto-secundario);
+    line-height: 1.7;
+}
+
+.conteudo-experiencia ul {
+    padding-left: 18px;
+    color: var(--cor-texto-secundario);
+    line-height: 1.9;
+}

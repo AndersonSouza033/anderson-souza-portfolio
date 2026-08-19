@@ -1,0 +1,49 @@
+:root {
+    --cor-fundo: #fafafa;
+    --cor-branco: #ffffff;
+    --cor-verde: #0f5132;
+    --cor-verde-hover: #0b3d26;
+    --cor-verde-claro: #e8f1ec;
+    --cor-texto: #161b1f;
+    --cor-texto-secundario: #51565c;
+    --cor-borda: #dce3df;
+    --sombra-cabecalho: 0 8px 30px rgba(15, 81, 50, 0.08);
+    --largura-maxima: 1500px;
+    --altura-cabecalho: 110px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+svg {
+    display: block;
+}
+
+.secao-navegacao {
+    scroll-margin-top: calc(var(--altura-cabecalho) + 20px);
+}
+
+.container-padrao {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+}

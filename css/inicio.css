@@ -1,0 +1,235 @@
+/* Página Inicial */
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: calc(var(--altura-cabecalho) + 50px) 5% 60px;
+    overflow: hidden;
+}
+
+.conteudo-inicial {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.texto-inicial {
+    max-width: 690px;
+}
+
+.saudacao {
+    display: block;
+    margin-bottom: 26px;
+    color: var(--cor-texto-secundario);
+    font-size: 20px;
+}
+
+.texto-inicial h1 {
+    margin-bottom: 18px;
+    font-size: clamp(62px, 6vw, 96px);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -5px;
+}
+
+.texto-inicial h1 span {
+    color: var(--cor-verde);
+}
+
+.texto-inicial h2 {
+    color: var(--cor-texto-secundario);
+    font-size: clamp(27px, 2.5vw, 39px);
+    font-weight: 500;
+}
+
+.texto-inicial p {
+    max-width: 620px;
+    color: var(--cor-texto-secundario);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.botoes-iniciais {
+    display: flex;
+    gap: 24px;
+    margin-top: 42px;
+}
+
+.botao {
+    min-width: 190px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 17px 23px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.botao span {
+    font-size: 23px;
+}
+
+.botao-principal {
+    border: 1px solid var(--cor-verde);
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+}
+
+.botao-principal:hover {
+    background-color: var(--cor-verde-hover);
+    transform: translateY(-3px);
+}
+
+.botao-secundario {
+    border: 1px solid var(--cor-verde);
+    background-color: transparent;
+    color: var(--cor-verde);
+}
+
+.botao-secundario:hover {
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+    transform: translateY(-3px);
+}
+
+.area-redes {
+    margin-top: 70px;
+}
+
+.area-redes > span {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--cor-texto-secundario);
+    font-size: 15px;
+}
+
+.redes-sociais {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.redes-sociais a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--cor-verde);
+    border-radius: 50%;
+    color: var(--cor-verde);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.redes-sociais svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.redes-sociais a:hover {
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+    transform: translateY(-3px);
+}
+
+.area-foto {
+    position: relative;
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-principal {
+    position: relative;
+    z-index: 5;
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+    background-color: var(--cor-verde);
+}
+
+.foto-placeholder,
+.placeholder-foto-sobre {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eeeeee;
+    color: #808080;
+    font-size: 18px;
+}
+
+.foto-principal img,
+.moldura-foto-sobre img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.moldura-traseira {
+    position: absolute;
+    z-index: 1;
+    width: 235px;
+    height: 165px;
+    border: 2px solid var(--cor-verde);
+    border-radius: 18px;
+}
+
+.moldura-superior {
+    top: 55px;
+    right: 0;
+    border-left: none;
+    border-bottom: none;
+    border-bottom-left-radius: 0;
+}
+
+.moldura-inferior {
+    bottom: 35px;
+    left: 50px;
+    border-top: none;
+    border-right: none;
+    border-top-right-radius: 0;
+}
+
+.circulo-decorativo {
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    z-index: 0;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background-color: var(--cor-verde-claro);
+    transform: translateY(-50%);
+}
+
+.pontos {
+    position: absolute;
+    z-index: 0;
+    width: 145px;
+    height: 120px;
+    background-image: radial-gradient(circle, var(--cor-verde) 2px, transparent 2px);
+    background-size: 18px 18px;
+    opacity: 0.7;
+}
+
+.pontos-superiores {
+    top: 20px;
+    left: 85px;
+}
+
+.pontos-inferiores {
+    right: -15px;
+    bottom: 10px;
+}

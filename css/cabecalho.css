@@ -1,0 +1,119 @@
+/* Cabeçalho - Navegação */
+
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: rgba(250, 250, 250, 0.96);
+    border-bottom: 1px solid rgba(220, 227, 223, 0.9);
+    box-shadow: var(--sombra-cabecalho);
+    backdrop-filter: blur(10px);
+}
+
+.container-cabecalho {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    height: var(--altura-cabecalho);
+    margin: 0 auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+}
+
+.identidade {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.icone-logo {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid var(--cor-verde);
+    border-radius: 14px;
+    transform: rotate(30deg);
+}
+
+.icone-logo span {
+    color: var(--cor-verde);
+    font-size: 21px;
+    font-weight: 800;
+    transform: rotate(-30deg);
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-logo strong {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+}
+
+.texto-logo span {
+    margin-top: 3px;
+    color: var(--cor-texto-secundario);
+    font-size: 14px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+}
+
+.menu a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    color: var(--cor-texto);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.menu a:hover {
+    color: var(--cor-verde);
+    background-color: var(--cor-verde-claro);
+}
+
+.menu a.ativo {
+    border-color: var(--cor-verde);
+    background-color: var(--cor-branco);
+    color: var(--cor-verde);
+    font-weight: 700;
+}
+
+.botao-curriculo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 24px;
+    border: 1px solid var(--cor-verde);
+    border-radius: 9px;
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-curriculo:hover {
+    background-color: var(--cor-verde-hover);
+    transform: translateY(-2px);
+}

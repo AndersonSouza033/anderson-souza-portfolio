@@ -1,0 +1,119 @@
+/* Seção Contato */
+.contato {
+    padding: 120px 5%;
+    background-color: var(--cor-fundo);
+}
+
+.conteudo-contato {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.texto-contato {
+    max-width: 680px;
+}
+
+.texto-contato p {
+    max-width: 620px;
+    margin-bottom: 38px;
+    color: var(--cor-texto-secundario);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.botao-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 24px;
+    border: 1px solid var(--cor-verde);
+    border-radius: 9px;
+    background-color: var(--cor-verde);
+    color: var(--cor-branco);
+    font-size: 15px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-whatsapp svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+}
+
+.botao-whatsapp:hover {
+    background-color: var(--cor-verde-hover);
+    transform: translateY(-3px);
+}
+
+.cartao-contato {
+    padding: 38px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 14px;
+    background-color: var(--cor-branco);
+}
+
+.cartao-contato h3 {
+    margin-bottom: 28px;
+    font-size: 24px;
+}
+
+.lista-contatos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item-contato {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+.item-contato:hover {
+    border-color: var(--cor-borda);
+    background-color: var(--cor-verde-claro);
+    transform: translateX(4px);
+}
+
+.icone-contato {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--cor-verde);
+    border-radius: 50%;
+    color: var(--cor-verde);
+}
+
+.icone-contato svg {
+    width: 21px;
+    height: 21px;
+    fill: currentColor;
+}
+
+.item-contato > span:last-child {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.item-contato small {
+    color: var(--cor-texto-secundario);
+    font-size: 12px;
+}
+
+.item-contato strong {
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    font-weight: 600;
+}

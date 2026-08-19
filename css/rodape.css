@@ -1,0 +1,27 @@
+/* Footer */
+.rodape {
+    padding: 28px 5%;
+    border-top: 1px solid var(--cor-borda);
+    background-color: var(--cor-branco);
+}
+
+.rodape .container-padrao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.rodape p,
+.rodape a {
+    color: var(--cor-texto-secundario);
+    font-size: 13px;
+}
+
+.rodape a:hover {
+    color: var(--cor-verde);
+}
+
+.card-tecnico {
+    grid-column: 1 / -1;
+}
